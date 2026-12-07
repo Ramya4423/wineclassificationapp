@@ -131,12 +131,6 @@ The Wine Classification Using Machine Learning project demonstrates the practica
 
 ---
 
-## 👩‍💻 Author
-
-**VSM**
-
----
-
 ## 📄 Disclaimer
 
 This project is developed for educational and learning purposes only. The prediction results are intended for analytical and demonstration purposes and should not be considered a substitute for professional laboratory testing or expert evaluation.
